@@ -1,12 +1,11 @@
 # My Portfolio Website :cupid: :sparkling_heart:
 
-[![Build Status](https://travis-ci.org/jamalihassan0307/jamalihassan0307.github.io.svg?branch=development)](https://travis-ci.org/jamalihassan0307/jamalihassan0307.github.io)
 
 This is my portfolio website (SPA), designed with Adobe XD & developed with Angular.
 
 ## URL
 
-- [https://jamalihassan0307.github.io/ ](https://jamalihassan0307.github.io/) :cupid::sparkling_heart:
+- [https://jamalihassan0307.github.io/portfolio.github.io/ ](https://jamalihassan0307.github.io/portfolio.github.io/) :cupid::sparkling_heart:
 
 ## Tech Stuff
 
