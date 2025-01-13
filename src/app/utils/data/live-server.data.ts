@@ -2,16 +2,18 @@ import { IProject } from "../IProject";
 
 export const liveServerData: IProject = {
   id: "D861BC2A-E9F7-4CF1-8F9B-886C255E723C",
-  name: "Live Server - VsCode Extension 💓",
-  description: "A development local Server with live reload feature.",
-  projectLink: "https://github.com/jamalihassan0307/vscode-live-server",
+  name: "Flutter Architecture Generator 💓",
+  description:
+    "A Visual Studio Code extension to scaffold Flutter projects with clean architecture patterns like MVVM, MVC, and NextWay's architecture.",
+  projectLink:
+    "https://github.com/jamalihassan0307/flutter-architecture-generator",
   isFeatured: true,
-  liveUrl:
-    "https://marketplace.visualstudio.com/items?itemName=jamalihassan0307.LiveServer",
+  liveUrl: "https://shorturl.at/xa6mc",
   features: [
-    "A quick development server with live browser reload.",
-    "Fully customizable",
-    "Remote Connect through WLAN",
+    "Generate clean architecture templates for Flutter projects.",
+    "Supports modular and scalable project structure (MVVM, MVC, NextWay's).",
+    "Automatically updates pubspec.yaml with essential dependencies.",
+    "Pre-defined boilerplate code templates for faster setup.",
   ],
   tags: ["node.js"],
   techStuff: ["Node.js", "vscode-extension"],
@@ -19,8 +21,20 @@ export const liveServerData: IProject = {
     {
       title: "About",
       data: [
-        "This extension is installed more than 1M (10 lakhs) times from marketplace (by 03.07.18)",
-        "Rating of this extension is 4.8 out of 5 (by 03.07.18)",
+        "The extension provides a clean project structure to improve scalability and maintainability.",
+        "Supports over 74 installs with positive feedback from users.",
+        "Includes pre-configured boilerplate templates for files like main.dart, constants, routers, and themes.",
+      ],
+    },
+    {
+      title: "Installation",
+      data: [
+        "Install directly from the Visual Studio Code Marketplace.",
+        "Alternatively, clone the repository and install manually using the following commands:",
+        "1. git clone https://github.com/jamalihassan0307/flutter-architecture-generator.git",
+        "2. cd flutter-architecture-generator",
+        "3. vsce package",
+        "4. code --install-extension flutter-architecture-generator-0.0.1.vsix",
       ],
     },
   ],
