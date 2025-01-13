@@ -64,7 +64,7 @@ export class ContactComponent implements OnInit {
 
   vscodeMarketplace = {
     name: "VSCode Extension Publisher",
-    url: "https://marketplace.visualstudio.com/publishers/",
+    url: "https://shorturl.at/FQ9Lj",
     iconUrl: "./assets/icons/vscode.svg",
   };
   ngOnInit() {}
