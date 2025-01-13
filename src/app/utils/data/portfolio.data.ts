@@ -6,8 +6,8 @@ export const portfoliloData: IProject = {
   description:
     "This is my portfolio website (SPA), designed with Adobe XD & developed with Angular 5",
   isFeatured: true,
-  projectLink: "https://github.com/jamalihassan0307/jamalihassan0307.github.io",
-  liveUrl: "https://jamalihassan0307.github.io",
+  projectLink: "https://jamalihassan0307.github.io/portfolio.github.io",
+  liveUrl: "https://jamalihassan0307.github.io/portfolio.github.io",
   features: [
     "No 3rd party CSS library or component is used 💖",
     "Filtering Project Cards in Portfolio Page",
@@ -15,7 +15,7 @@ export const portfoliloData: IProject = {
     "Reuseable Components & Responsive UI",
     "CI/CD to deploy website",
   ],
-  tags: ["angular", "css"],
+  tags: ["angular", "HTML CSS"],
   techStuff: ["Angular 5", "Angular Animation", "CSS", "TypeScript"],
   additionalData: [],
 };
