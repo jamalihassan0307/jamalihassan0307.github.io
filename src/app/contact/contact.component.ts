@@ -13,7 +13,7 @@ export class ContactComponent implements OnInit {
     profile: [
       {
         name: "Facebook",
-        url: "https://web.facebook.com/",
+        url: "https://web.facebook.com/profile.php?id=61558862693997",
         iconUrl: "./assets/icons/facebook.svg",
       },
       {
@@ -64,7 +64,7 @@ export class ContactComponent implements OnInit {
 
   vscodeMarketplace = {
     name: "VSCode Extension Publisher",
-    url: "https://marketplace.visualstudio.com/publishers",
+    url: "https://marketplace.visualstudio.com/publishers/",
     iconUrl: "./assets/icons/vscode.svg",
   };
   ngOnInit() {}
