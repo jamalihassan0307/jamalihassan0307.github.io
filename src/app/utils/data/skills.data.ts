@@ -1,46 +1,40 @@
-import { ISkill } from '../ISkill';
+import { ISkill } from "../ISkill";
 
 export const SKILLS_DATA: ISkill[] = [
   {
-    type: 'Programming Language',
-    names: [
-      'C', 'C#', 'JavaScript', 'TypeScript', 'Python'
-    ]
+    type: "Major Skills - Mobile Development",
+    names: ["Flutter", "Dart"],
   },
   {
-    type: 'Backend',
+    type: "Major Skills - Web Development",
     names: [
-      'Node.js & Express.js', 'ASP.NET Core/MVC/WebAPI'
-    ]
+      "React.js",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "ASP.NET Core/MVC/WebAPI",
+    ],
   },
   {
-    type: 'Frontend',
-    names: [
-      'Angular', 'React.js', 'CSS', 'HTML', 'jQuery'
-    ]
+    type: "Programming Languages",
+    names: ["C", "C++", "C#", "Python", "Java", "Java Applet", "Java Swing"],
   },
   {
-    type: 'Database & ORM',
-    names: [
-      'SQL Server', 'MongoDB', 'Entity Framework', 'Mongoose'
-    ]
+    type: "Database & ORM",
+    names: ["Firebase", "Entity Framework"],
   },
   {
-    type: 'Cloud',
-    names: [
-      'Azure Web Service & Storage', 'Firebase DB & Functions', 'Heroku'
-    ]
+    type: "Cloud & Hosting",
+    names: ["Azure Web Service & Storage", "Firebase DB & Functions"],
   },
   {
-    type: 'Testing',
-    names: [
-      'Jest', 'Mocha'
-    ]
+    type: "Authentication & Security",
+    names: ["JWT", "Local Cookies"],
   },
   {
-    type: 'Others',
-    names: [
-      'Git & GitHub', 'CI/CD', 'REST API', 'JWT', 'Auth0'
-    ]
+    type: "Version Control & Others",
+    names: ["Git & GitHub", "REST API", "WebSocket"],
   },
 ];
