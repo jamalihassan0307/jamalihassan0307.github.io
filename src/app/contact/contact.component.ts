@@ -13,12 +13,12 @@ export class ContactComponent implements OnInit {
     profile: [
       {
         name: "Facebook",
-        url: "https://facebook.com/deyjamalihassan0307",
+        url: "https://web.facebook.com/",
         iconUrl: "./assets/icons/facebook.svg",
       },
       {
         name: "Twitter",
-        url: "https://twitter.com/dey_jamalihassan0307",
+        url: "https://twitter.com/jamalihassan0307",
         iconUrl: "./assets/icons/twitter.svg",
       },
       {
@@ -28,7 +28,7 @@ export class ContactComponent implements OnInit {
       },
       {
         name: "LinkedIn",
-        url: "https://www.linkedin.com/in/jamalihassan0307",
+        url: "https://www.linkedin.com/in/ali-hassan-bahawalpur-pakistan-jamalihassan0307/",
         iconUrl: "./assets/icons/linkedin.svg",
       },
     ],
@@ -40,17 +40,17 @@ export class ContactComponent implements OnInit {
       },
       {
         name: "Hackerrank",
-        url: "https://hackerrank.com/jamalihassan0307",
+        url: "https://www.hackerrank.com/profile/jamalihassan0307",
         iconUrl: "./assets/icons/hackerrank.svg",
       },
       {
         name: "Stackoverflow",
-        url: "https://stackoverflow.com/story/jamalihassan0307",
+        url: "https://stackoverflow.com/users/25157227/jamalihassan0307",
         iconUrl: "./assets/icons/stackoverflow.svg",
       },
       {
         name: "Pluralsight",
-        url: "https://www.pluralsight.com/profile/jamalihassan0307",
+        url: "https://www.pluralsight.com/",
         iconUrl: "./assets/icons/pluralsight.svg",
       },
     ],
@@ -58,13 +58,13 @@ export class ContactComponent implements OnInit {
 
   email = {
     name: "Email",
-    url: "mailto:jamalihassan0307@outlook.com",
+    url: "mailto:jamalihassan0307@gmail.com",
     iconUrl: "./assets/icons/email.svg",
   };
 
   vscodeMarketplace = {
     name: "VSCode Extension Publisher",
-    url: "https://marketplace.visualstudio.com/publishers/jamalihassan0307",
+    url: "https://marketplace.visualstudio.com/publishers",
     iconUrl: "./assets/icons/vscode.svg",
   };
   ngOnInit() {}
