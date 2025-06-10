@@ -4,6 +4,8 @@
 /backup
 *.log
 *.xd
+.angular
+
 
 # compiled output
 /dist

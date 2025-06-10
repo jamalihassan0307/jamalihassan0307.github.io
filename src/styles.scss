@@ -1,5 +1,6 @@
-@import url('https://fonts.googleapis.com/css?family=Cormorant+Garamond|Open+Sans:300i,300|Lato');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&family=Lato:wght@300;400;700&display=swap');
 @import './app/var';
+
 *,
 *::after,
 *::before {
@@ -11,12 +12,16 @@
 html {
   font-size: 10px;
   font-family: 'Open Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
 }
 
 body {
-  width: 100vw; // height: 100vh;
+  width: 100vw;
   overflow-x: hidden;
   background-color: $bg-color;
+  color: $text-color;
+  line-height: 1.6;
+  
   &.isSideDrawerOpen {
     overflow: hidden;
   }
@@ -37,34 +42,91 @@ body {
   }
 }
 
-@media (max-width: 460px) {
+// Custom Scrollbar
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: $color2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $color1;
+  border-radius: 4px;
+  
+  &:hover {
+    background: darken($color1, 10%);
+  }
+}
+
+// Global Button Styles
+button {
+  cursor: pointer;
+  font-family: inherit;
+  
+  &:focus {
+    outline: none;
+  }
+}
+
+// Global Link Styles
+a {
+  color: $color1;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  
+  &:hover {
+    color: lighten($color1, 10%);
+  }
+}
+
+// Global Heading Styles
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+// Responsive Typography
+@media (max-width: 768px) {
+  html {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 480px) {
   html {
     font-size: 8px;
   }
 }
 
-@media (max-width: 360px) {
-  html {
-    font-size: 7px;
+// Animation Classes
+.fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.slide-up {
+  animation: slideUp 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
   }
 }
 
-@media (max-width: 270px) {
-  html {
-    font-size: 5px;
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
   }
 }
 
-*::-webkit-scrollbar {
-  width: 0.5rem;
-  border-radius: 1rem;
-}
-
-*::-webkit-scrollbar-track {
-  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
-}
-
-*::-webkit-scrollbar-thumb {
-  background-color: rgba(#fff, 0.4);
-  outline: 1px solid slategrey;
-}
