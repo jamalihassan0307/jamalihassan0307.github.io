@@ -1,0 +1,44 @@
+{
+  "configVersion": 1,
+  "timestamp": 1752606616937,
+  "index": "https://jamalihassan0307.github.io/portfolio.github.io/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "https://jamalihassan0307.github.io/portfolio.github.io/favicon.ico",
+        "https://jamalihassan0307.github.io/portfolio.github.io/index.html"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "https://jamalihassan0307.github.io/portfolio.github.io/favicon.ico": "fd61ac4e27163ada907c1090ef8a82e78437289b",
+    "https://jamalihassan0307.github.io/portfolio.github.io/index.html": "cfa163b8690c8483b359686063655b7469db751f"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
