@@ -16,21 +16,13 @@ export class ContactComponent implements OnInit {
         url: "https://web.facebook.com/profile.php?id=61558862693997",
         iconUrl: "./assets/icons/facebook.svg",
       },
-      {
-        name: "Twitter",
-        url: "https://twitter.com/jamalihassan0307",
-        iconUrl: "./assets/icons/twitter.svg",
-      },
+      
       {
         name: "Instagram",
         url: "https://www.instagram.com/jamalihassan0307/",
         iconUrl: "./assets/icons/instagram.svg",
       },
-      {
-        name: "LinkedIn",
-        url: "https://www.linkedin.com/in/ali-hassan-bahawalpur-pakistan-jamalihassan0307/",
-        iconUrl: "./assets/icons/linkedin.svg",
-      },
+     
     ],
     work: [
       {
@@ -38,21 +30,13 @@ export class ContactComponent implements OnInit {
         url: "https://github.com/jamalihassan0307",
         iconUrl: "./assets/icons/github.svg",
       },
+     
       {
-        name: "Hackerrank",
-        url: "https://www.hackerrank.com/profile/jamalihassan0307",
-        iconUrl: "./assets/icons/hackerrank.svg",
+        name: "Medium",
+        url: "https://medium.com/@jamalihassan0307",
+        iconUrl: "./assets/icons/medium.svg",
       },
-      {
-        name: "Stackoverflow",
-        url: "https://stackoverflow.com/users/25157227/jamalihassan0307",
-        iconUrl: "./assets/icons/stackoverflow.svg",
-      },
-      {
-        name: "Pluralsight",
-        url: "https://www.pluralsight.com/",
-        iconUrl: "./assets/icons/pluralsight.svg",
-      },
+     
     ],
   };
 
@@ -63,9 +47,9 @@ export class ContactComponent implements OnInit {
   };
 
   vscodeMarketplace = {
-    name: "VSCode Extension Publisher",
-    url: "https://shorturl.at/FQ9Lj",
-    iconUrl: "./assets/icons/vscode.svg",
+    name: "Linkedin",
+    url: "https://linkedin.com/in/jamalihassan0307/",
+    iconUrl: "./assets/icons/linkedin.svg",
   };
   ngOnInit() {}
 
