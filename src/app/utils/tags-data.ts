@@ -1,8 +1,9 @@
 export const tagData = [
-  { displayName: "Flutter", isSelected: true },
-  { displayName: "React.js", isSelected: true },
-  { displayName: "Node.js", isSelected: true },
-  { displayName: "ASP.NET", isSelected: true },
-  { displayName: "HTML CSS", isSelected: true },
+  { displayName: "ALL", isSelected: true },
+  { displayName: "SQLite", isSelected: !true },
+  { displayName: "Firebase", isSelected: !true },
+  { displayName: "APIs", isSelected: !true },
+  { displayName: "AI", isSelected: !true },
+  { displayName: "Streaming", isSelected: !true },
   { displayName: "Others", isSelected: !true },
 ];

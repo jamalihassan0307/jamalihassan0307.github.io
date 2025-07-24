@@ -3,9 +3,11 @@
 # Custom
 /backup
 *.log
-*.xd
-.angular
+.angular/
 
+
+
+*.xd
 
 # compiled output
 /dist

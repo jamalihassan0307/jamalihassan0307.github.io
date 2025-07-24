@@ -1,6 +1,7 @@
 export interface IProject {
   id: number | string;
   name: string;
+  image?: string;
   description: string;
   projectLink: string;
   liveUrl?: string;

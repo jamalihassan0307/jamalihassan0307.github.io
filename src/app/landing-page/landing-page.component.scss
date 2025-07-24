@@ -1,29 +1,25 @@
 @import '../var';
-
+$sm_break_point:560px;
 .root-container {
   display: flex;
   flex-direction: column;
   height: 100vh;
   width: 100vw;
-  background: linear-gradient(135deg, $gradient-start 0%, $gradient-end 100%);
-  position: relative;
-  overflow: hidden;
 }
 
 .overlay {
   height: 100vh;
   width: 100vw;
   overflow: hidden;
-  z-index: 0;
+  z-index: -1;
   display: block;
-  background: $color1;
+  background: $color2;
   position: fixed;
   right: 0;
   top: 0;
   pointer-events: none;
   clip-path: ellipse(50vw 40vh at 50% 50%);
   transform: scale(2) translate(27vw, -18vh) rotate(335deg);
-  opacity: 0.1;
   animation: 1s ease-in-out 0.2s both leftToRight;
 }
 
@@ -34,47 +30,24 @@
 
 .navbar {
   width: 100%;
-  color: $text-color;
-  font-size: 1.8rem;
-  padding: 2rem;
+  color: $off-white;
+  font-size: 2rem;
+  padding: 1.6rem;
   display: flex;
   justify-content: center;
   align-items: center;
-  position: relative;
-  z-index: 10;
-  backdrop-filter: blur(10px);
-  background: rgba($color2, 0.1);
 }
 
 .nav-items {
   .nav-item {
     display: inline-block;
-    padding: 0.5rem 1rem;
-    margin: 0 1.5rem;
+    padding: 0.2rem 0;
+    margin: 0.6rem 1rem;
     user-select: none;
     cursor: pointer;
-    color: $text-color;
+    border-bottom: 0.3rem solid $green;
+    color: $off-white;
     text-decoration: none;
-    position: relative;
-    transition: all 0.3s ease;
-    
-    &::after {
-      content: '';
-      position: absolute;
-      width: 0;
-      height: 2px;
-      bottom: 0;
-      left: 0;
-      background-color: $color1;
-      transition: width 0.3s ease;
-    }
-    
-    &:hover {
-      color: $color1;
-      &::after {
-        width: 100%;
-      }
-    }
   }
 }
 
@@ -86,53 +59,43 @@
   align-items: center;
   height: 100%;
   font-size: 1.6rem;
-  color: $text-color;
+  color: $off-white;
   margin-top: 5%;
-  position: relative;
-  z-index: 5;
 }
 
 .short-bio {
-  font-size: 1.8rem;
+  font-size: 1.6rem;
   padding: 1.6rem;
-  font-weight: 300;
+  font-weight: normal;
   animation: 1s ease-in-out 0.2s both fadeIn;
-  color: $color1;
-  letter-spacing: 1px;
 }
 
 .quote {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 2.2rem;
-  padding: 2rem;
-  padding-top: 0;
+  font-size: 1.8rem;
+  padding: 1rem;
+  padding-top: 0rem;
   animation: 1s ease-in-out 0.4s both fadeIn;
-  color: $text-color;
-  text-align: center;
-  max-width: 600px;
-  line-height: 1.6;
 }
 
 .name {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 3.2rem;
+  font-size: 2.4rem;
   font-weight: bold;
   line-height: 1.6;
-  padding-top: 1rem;
+  padding-top: 0.6rem;
   text-transform: uppercase;
   letter-spacing: 0.4rem;
   word-spacing: 0.2rem;
   text-align: center;
-  margin-bottom: 2rem;
+  margin-bottom: -2.5rem;
   animation: 1s ease-in-out 0.6s both fadeIn;
-  color: $off-white;
-  
   &:hover {
     .strip::after {
-      left: -2rem;
+      left: -1rem;
     }
     .strip::before {
-      left: 2rem;
+      left: 1rem;
     }
   }
 }
@@ -144,75 +107,81 @@
   margin: auto;
   margin-bottom: 2rem;
   animation: 1s ease-in-out 0.8s both fadeIn;
-  
-  &::before, &::after {
+  &::before {
     transition: 0.3s all ease-in-out;
     content: '';
     position: absolute;
     display: inline-block;
     height: 2px;
-    background-color: $color1;
+    background-color: #e74c3c;
+    margin: 2px 0;
     width: 100%;
     margin: auto;
-  }
-  
-  &::before {
     top: 0;
     left: -1rem;
   }
-  
   &::after {
+    transition: 0.3s all ease-in-out;
+    position: absolute;
+    display: inline-block;
+    content: '';
+    height: 2px;
+    background-color: #e74c3c;
+    margin: 2px 0;
+    width: 100%;
+    margin: auto;
     top: 4px;
     left: 1rem;
   }
 }
 
 .special-btn {
-  min-width: 18rem;
-  line-height: 2.4;
-  font-size: 1.6rem;
-  padding: 0.8rem 2rem;
-  margin-top: 3rem;
-  background-color: transparent;
-  color: $color1;
-  border: 2px solid $color1;
+  min-width: 15rem;
+  line-height: 2.2;
+  font-size: 1.4rem;
+  padding: 0.5rem;
+  margin-top: 2rem;
+  background-color: $color1;
+  color: #fff;
+  border: none;
   outline: none;
-  border-radius: 4px;
+  border-radius: 100rem;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all .3s ease-in-out;
   animation: fadeIn 1s ease-in-out 1s both;
+  box-shadow: 7px 5px 8px 0 rgba(0, 0, 0, .31);
   position: relative;
-  overflow: hidden;
-  
-  &::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: -100%;
-    width: 100%;
-    height: 100%;
-    background: rgba($color1, 0.1);
-    transition: all 0.3s ease;
-  }
-  
   span {
     position: relative;
-    z-index: 1;
-    transition: all 0.3s ease;
+    transform: translateX(0.7rem);
+    display: inline-block;
+    transition: all 0.3s ease-in-out;
   }
-  
   &:hover {
-    background-color: rgba($color1, 0.1);
-    transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba($color1, 0.2);
-    
-    &::before {
-      left: 0;
+    background-color: $color3;
+    animation-play-state: paused;
+    &::after {
+      transform: translateX(0.2rem);
+      opacity: 1;
+    }
+    span {
+      transform: translateX(-0.2rem);
     }
   }
-  
   &:active {
-    transform: translateY(0);
+    transform: scale(0.8);
+    box-shadow: 4px 5px 5px 0px rgba(0, 0, 0, 0.31);
+  }
+  &::after {
+    content: '\00bb';
+    position: relative;
+    opacity: 0;
+    vertical-align: sub;
+    font-size: 2.7rem;
+    line-height: 0;
+    transform: translateX(25px);
+    display: inline-block;
+    transition: all 0.3s ease-in-out;
   }
 }
 
@@ -270,38 +239,62 @@
 
 @keyframes leftToRight {
   0% {
-    opacity: 0;
-    transform: translateX(-20%) scale(2) rotate(335deg);
+    display: relative;
+    opacity: 0.1;
+    left: -20%;
   }
   100% {
-    opacity: 0.1;
-    transform: translateX(0) scale(2) rotate(335deg);
+    display: relative;
+    opacity: 1;
+    left: 0%;
   }
 }
 
 @keyframes fadeIn {
   0% {
     opacity: 0;
-    transform: translateY(20px);
+    transform: scale(0);
   }
   100% {
     opacity: 1;
-    transform: translateY(0);
+    transform: scale(1);
   }
 }
 
 @keyframes tada {
-  0% { transform: scale(1); }
-  10% { transform: scale(1.1) rotate(-3deg); }
-  20% { transform: scale(1.1) rotate(3deg); }
-  30% { transform: scale(1.1) rotate(-3deg); }
-  40% { transform: scale(1.1) rotate(3deg); }
-  50% { transform: scale(1.1) rotate(-3deg); }
-  60% { transform: scale(1.1) rotate(3deg); }
-  70% { transform: scale(1.1) rotate(-3deg); }
-  80% { transform: scale(1.1) rotate(3deg); }
-  90% { transform: scale(1.1) rotate(-3deg); }
-  100% { transform: scale(1); }
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  10% {
+    transform: scale(1.1) rotate(-4deg);
+  }
+  20% {
+    transform: scale(1.1) rotate(4deg);
+  }
+  30% {
+    transform: scale(1.1) rotate(-4deg);
+  }
+  40% {
+    transform: scale(1.1) rotate(4deg);
+  }
+  50% {
+    transform: scale(1.1) rotate(-4deg);
+  }
+  60% {
+    transform: scale(1.1) rotate(4deg);
+  }
+  70% {
+    transform: scale(1.1) rotate(-4deg);
+  }
+  80% {
+    transform: scale(1.1) rotate(4deg);
+  }
+  90% {
+    transform: scale(1.1) rotate(-4deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
 }
 
 @keyframes stripAnimation {
@@ -312,46 +305,5 @@
   100% {
     transform: translateX(0px) rotateZ(-16deg);
     opacity: 1;
-  }
-}
-
-// Responsive Design
-@media (max-width: 768px) {
-  .navbar {
-    padding: 1rem;
-  }
-  
-  .nav-items .nav-item {
-    margin: 0 0.8rem;
-    font-size: 1.6rem;
-  }
-  
-  .quote {
-    font-size: 1.8rem;
-    padding: 1rem;
-  }
-  
-  .name {
-    font-size: 2.8rem;
-  }
-  
-  .special-btn {
-    min-width: 16rem;
-    font-size: 1.4rem;
-  }
-}
-
-@media (max-width: 480px) {
-  .nav-items .nav-item {
-    margin: 0 0.5rem;
-    font-size: 1.4rem;
-  }
-  
-  .quote {
-    font-size: 1.6rem;
-  }
-  
-  .name {
-    font-size: 2.4rem;
   }
 }

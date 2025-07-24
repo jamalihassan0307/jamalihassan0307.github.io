@@ -2,39 +2,77 @@ import { ISkill } from "../ISkill";
 
 export const SKILLS_DATA: ISkill[] = [
   {
-    type: "Major Skills - Mobile Development",
-    names: ["Flutter", "Dart"],
-  },
-  {
-    type: "Major Skills - Web Development",
+    type: "Mobile & Cross-Platform Development",
     names: [
-      "React.js",
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "TypeScript",
-      "Node.js",
-      "ASP.NET Core/MVC/WebAPI",
+      "Flutter", 
+      "Dart", 
+      "Android Studio",
+      "Android Development",
+      "Flutter Web"
     ],
   },
   {
     type: "Programming Languages",
-    names: ["C", "C++", "C#", "Python", "Java", "Java Applet", "Java Swing"],
+    names: [
+      "Dart",
+      "Java", 
+      "Kotlin",
+      "C++"
+    ],
   },
   {
-    type: "Database & ORM",
-    names: ["Firebase", "Entity Framework"],
+    type: "State Management",
+    names: [
+      "Riverpod", 
+      "GetX",
+      "Provider"
+    ],
   },
   {
-    type: "Cloud & Hosting",
-    names: ["Azure Web Service & Storage", "Firebase DB & Functions"],
+    type: "Backend & APIs",
+    names: [
+      "REST API",
+      "WebSocket",
+      "Firebase",
+      "Google Maps API", 
+      "Google Auth", 
+      "Google Cloud Functions"
+    ],
   },
   {
-    type: "Authentication & Security",
-    names: ["JWT", "Local Cookies"],
+    type: "Database",
+    names: [
+      "Firestore",
+      "SQLite",
+    ],
   },
   {
-    type: "Version Control & Others",
-    names: ["Git & GitHub", "REST API", "WebSocket"],
+    type: "UI/UX Design",
+    names: [
+      "Figma",
+      "Adobe XD",
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Responsive Design"
+    ]
   },
+  {
+    type: "Tools & Version Control",
+    names: [
+      "Git",
+      "GitHub",
+      "Jira",
+      "VSCode",
+      "Postman",
+      "Swagger"
+    ]
+  },
+  {
+    type: "Testing",
+    names: [
+      "Unit Testing",
+      "Widget Testing",
+      "Integration Testing"
+    ]
+  }
 ];
