@@ -5,7 +5,7 @@ This is my portfolio website (SPA), designed with Adobe XD & developed with Angu
 
 ## URL
 
-- [https://jamalihassan0307.github.io/portfolio.github.io/ ](https://jamalihassan0307.github.io/portfolio.github.io/) :cupid::sparkling_heart:
+- [http://jamalihassan.me/](http://jamalihassan.me/) :cupid::sparkling_heart:
 
 ## Tech Stuff
 
